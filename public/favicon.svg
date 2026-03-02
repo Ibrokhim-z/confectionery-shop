@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="32" fill="#16a34a"/>
+
+  <!-- Cake base (bottom layer) -->
+  <rect x="10" y="40" width="44" height="14" rx="4" fill="#ffffff"/>
+
+  <!-- Cake middle layer -->
+  <rect x="15" y="28" width="34" height="14" rx="4" fill="#f0fdf4"/>
+
+  <!-- Cake top layer -->
+  <rect x="20" y="18" width="24" height="12" rx="4" fill="#ffffff"/>
+
+  <!-- Frosting drips on bottom -->
+  <path d="M14 40 Q17 36 20 40 Q23 36 26 40 Q29 36 32 40 Q35 36 38 40 Q41 36 44 40 Q47 36 50 40" 
+        fill="none" stroke="#bbf7d0" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Frosting drips on middle -->
+  <path d="M19 28 Q22 24 25 28 Q28 24 31 28 Q34 24 37 28 Q40 24 43 28" 
+        fill="none" stroke="#bbf7d0" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Candles -->
+  <rect x="27" y="10" width="4" height="9" rx="2" fill="#fbbf24"/>
+  <rect x="35" y="12" width="4" height="7" rx="2" fill="#fbbf24"/>
+
+  <!-- Flames -->
+  <ellipse cx="29" cy="9" rx="2" ry="3" fill="#f97316"/>
+  <ellipse cx="37" cy="11" rx="2" ry="3" fill="#f97316"/>
+
+  <!-- Shine dots -->
+  <circle cx="29" cy="8.5" r="1" fill="#fef9c3" opacity="0.9"/>
+  <circle cx="37" cy="10.5" r="1" fill="#fef9c3" opacity="0.9"/>
+</svg>
